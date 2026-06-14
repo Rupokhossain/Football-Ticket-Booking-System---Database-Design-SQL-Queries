@@ -29,7 +29,7 @@ I have implemented the following database operations:
    - Performing analytical queries using `AVG` and `Subqueries`.
    - Managing output with `LIMIT`, `OFFSET`, and `ORDER BY`.
 
-> **The SQL code can be found in the `assignment.sql` file in this repository.**
+> **The SQL code can be found in the `QUERY.sql` file in this repository.**
 
 ### Part 3: Theoretical Interview (Viva)
 I have recorded a video explaining three key database concepts based on this project:
@@ -58,7 +58,7 @@ Links users to their specific match tickets.
 ## ⚙️ How to Run
 1. Clone this repository.
 2. Open your preferred PostgreSQL tool (e.g., pgAdmin or Beekeeper Studio).
-3. Copy the content of `assignment.sql` and run it in your query editor.
+3. Copy the content of `QUERY.sql` and run it in your query editor.
 4. Execute the query sections one by one to see the expected results.
 
 ## 🎓 Academic Integrity
